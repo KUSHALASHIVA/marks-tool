@@ -27,3 +27,6 @@ def percentage(part, whole):
     if whole == 0:
         return 0.0
     return round(part / whole * 100, 1)
+
+def failed_count(marks, pass_mark=40):
+    return len(marks) - pass_count(marks, pass_mark)
