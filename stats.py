@@ -1,6 +1,14 @@
 import os
 
 
+def average(marks):
+    return round(sum(marks) / len(marks), 1)
+
+
+def highest(marks):
+    return max(marks)
+
+
 def lowest(marks):
     return min(marks)
 
